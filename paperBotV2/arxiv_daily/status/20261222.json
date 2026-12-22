@@ -1,0 +1,51 @@
+{
+  "date": "20261222",
+  "status": "success",
+  "stage": "completed",
+  "workflow": "arxiv_daily_full",
+  "run_id": "51034403835",
+  "run_attempt": "1",
+  "trigger": "schedule",
+  "started_at": "2026-12-22T10:30:26+00:00",
+  "ended_at": "2026-12-22T10:52:50+00:00",
+  "fetch": {
+    "success": true,
+    "total_papers": 332,
+    "by_category": {
+      "cs.IR": {
+        "success": true,
+        "papers": 27,
+        "pages": 1,
+        "error": ""
+      },
+      "cs.CL": {
+        "success": true,
+        "papers": 109,
+        "pages": 2,
+        "error": ""
+      },
+      "cs.CV": {
+        "success": true,
+        "papers": 196,
+        "pages": 2,
+        "error": ""
+      }
+    }
+  },
+  "llm": {
+    "rough_rank_total": 316,
+    "rough_rank_success": 316,
+    "rough_rank_failed": 0,
+    "fine_rank_total": 20,
+    "fine_rank_success": 20,
+    "fine_rank_failed": 0,
+    "avg_rough_score": 2.06,
+    "avg_fine_score": 6.75
+  },
+  "output": {
+    "daily_json_written": true,
+    "html_generated": true,
+    "feishu_should_send": true
+  },
+  "error": ""
+}
